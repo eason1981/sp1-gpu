@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
+pico-vm = { path = "../brevis-vm/vm" }
+
 lazy_static = "1.4.0"
 p3-baby-bear = { workspace = true }
 p3-bn254-fr = { workspace = true }
